@@ -1,0 +1,36 @@
+{
+  "trained_at": "2026-12-13T06:48:18.298928+00:00",
+  "algorithm": "RandomForestRegressor (Scikit-learn)",
+  "dataset_source": "synthetic_bootstrap",
+  "limitations": "Fewer than 40 real SQLite samples exist; using a clearly labelled 900-row synthetic bootstrap dataset. Re-train after collecting real hardware telemetry for host-specific power calibration.",
+  "training_rows": 720,
+  "test_rows": 180,
+  "power_metrics": {
+    "r2_score": 0.9945,
+    "mae_watts": 1.74,
+    "rmse_watts": 2.24
+  },
+  "cpu_workload_metrics": {
+    "mae_pct": 3.83
+  },
+  "gpu_workload_metrics": {
+    "mae_pct": 3.31
+  },
+  "feature_importances_pct": {
+    "cpu_usage_pct": 0.06,
+    "gpu_usage_pct": 2.4,
+    "cpu_temp_c": 0.15,
+    "gpu_temp_c": 0.98,
+    "ram_usage_pct": 0.04,
+    "cpu_power_w": 0.85,
+    "gpu_power_w": 82.61,
+    "workload_code": 0.0,
+    "mode_code": 0.04,
+    "compute_intensity": 12.86
+  },
+  "model_files": {
+    "power_model": "C:\\Users\\Dell\\.gemini\\antigravity\\scratch\\smarter-chips-lower-power\\backend\\ai\\models\\power_rf.joblib",
+    "cpu_model": "C:\\Users\\Dell\\.gemini\\antigravity\\scratch\\smarter-chips-lower-power\\backend\\ai\\models\\cpu_next_rf.joblib",
+    "gpu_model": "C:\\Users\\Dell\\.gemini\\antigravity\\scratch\\smarter-chips-lower-power\\backend\\ai\\models\\gpu_next_rf.joblib"
+  }
+}

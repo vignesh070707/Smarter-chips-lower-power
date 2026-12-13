@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background:
+    radial-gradient(circle at 10% 8%, rgba(0, 212, 255, 0.12), transparent 36%),
+    radial-gradient(circle at 88% 14%, rgba(16, 185, 129, 0.09), transparent 34%),
+    linear-gradient(160deg, #040814 0%, #070e20 55%, #050a18 100%);
+  min-height: 100vh;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.mono-num {
+  font-family: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tech-card {
+  background: rgba(11, 20, 44, 0.86);
+  border: 1px solid rgba(56, 189, 248, 0.18);
+  border-radius: 1rem;
+  padding: 1.15rem;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 24px rgba(0, 212, 255, 0.08);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.tech-card:hover {
+  border-color: rgba(0, 212, 255, 0.36);
+  box-shadow: 0 8px 28px rgba(0, 212, 255, 0.12);
+}
+
+.btn-tech {
+  @apply inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-xl text-xs font-semibold border border-cyan-400/30 bg-slate-900/90 text-slate-100 hover:border-cyan-400 hover:bg-cyan-500/15 transition cursor-pointer;
+}
+
+.btn-green {
+  @apply border-emerald-400/45 bg-emerald-500/15 text-emerald-300 hover:bg-emerald-500/25 hover:border-emerald-400;
+}
+
+.btn-warn {
+  @apply border-amber-400/45 bg-amber-500/15 text-amber-300 hover:bg-amber-500/25 hover:border-amber-400;
+}
+
+.tech-input {
+  @apply w-full bg-slate-950/90 border border-cyan-400/25 rounded-xl px-3 py-2 text-sm text-slate-100 focus:outline-none focus:border-cyan-400;
+}
